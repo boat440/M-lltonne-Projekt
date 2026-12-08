@@ -1,20 +1,14 @@
 {
-  "generated_at": "2026-12-07T23:25:02+01:00",
-  "date_for": "2026-12-08",
+  "generated_at": "2026-12-08T17:04:20+01:00",
+  "date_for": "2026-12-09",
   "types": [
-    "gelber_sack"
+    "bio"
   ],
-  "next_pickup_date": "2026-12-08",
+  "next_pickup_date": "2026-12-09",
   "next_types": [
-    "gelber_sack"
+    "bio"
   ],
   "upcoming": [
-    {
-      "date": "2026-12-07",
-      "types": [
-        "papier"
-      ]
-    },
     {
       "date": "2026-12-08",
       "types": [
@@ -37,6 +31,12 @@
       "date": "2026-12-21",
       "types": [
         "gelber_sack"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "types": [
+        "bio"
       ]
     }
   ]
