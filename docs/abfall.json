@@ -1,18 +1,12 @@
 {
-  "generated_at": "2026-12-09T19:34:31+01:00",
-  "date_for": "2026-12-10",
+  "generated_at": "2026-12-10T00:51:05+01:00",
+  "date_for": "2026-12-11",
   "types": [],
   "next_pickup_date": "2026-12-16",
   "next_types": [
     "restmuell"
   ],
   "upcoming": [
-    {
-      "date": "2026-12-09",
-      "types": [
-        "bio"
-      ]
-    },
     {
       "date": "2026-12-16",
       "types": [
