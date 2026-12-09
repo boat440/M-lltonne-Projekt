@@ -1,20 +1,12 @@
 {
-  "generated_at": "2026-12-08T22:05:25+01:00",
-  "date_for": "2026-12-09",
-  "types": [
-    "bio"
-  ],
-  "next_pickup_date": "2026-12-09",
+  "generated_at": "2026-12-09T19:34:31+01:00",
+  "date_for": "2026-12-10",
+  "types": [],
+  "next_pickup_date": "2026-12-16",
   "next_types": [
-    "bio"
+    "restmuell"
   ],
   "upcoming": [
-    {
-      "date": "2026-12-08",
-      "types": [
-        "gelber_sack"
-      ]
-    },
     {
       "date": "2026-12-09",
       "types": [
