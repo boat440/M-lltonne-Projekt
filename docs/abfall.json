@@ -1,7 +1,9 @@
 {
-  "generated_at": "2026-12-14T22:49:58+01:00",
-  "date_for": "2026-12-15",
-  "types": [],
+  "generated_at": "2026-12-15T06:59:52+01:00",
+  "date_for": "2026-12-16",
+  "types": [
+    "restmuell"
+  ],
   "next_pickup_date": "2026-12-16",
   "next_types": [
     "restmuell"
