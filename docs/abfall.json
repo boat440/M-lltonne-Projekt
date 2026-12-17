@@ -1,18 +1,12 @@
 {
-  "generated_at": "2026-12-16T20:14:57+01:00",
-  "date_for": "2026-12-17",
+  "generated_at": "2026-12-17T12:20:37+01:00",
+  "date_for": "2026-12-18",
   "types": [],
   "next_pickup_date": "2026-12-21",
   "next_types": [
     "gelber_sack"
   ],
   "upcoming": [
-    {
-      "date": "2026-12-16",
-      "types": [
-        "restmuell"
-      ]
-    },
     {
       "date": "2026-12-21",
       "types": [
