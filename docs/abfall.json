@@ -1,18 +1,12 @@
 {
-  "generated_at": "2026-12-30T17:46:30+01:00",
-  "date_for": "2026-12-31",
+  "generated_at": "2026-12-31T13:47:45+01:00",
+  "date_for": "2027-01-01",
   "types": [],
   "next_pickup_date": "2027-01-04",
   "next_types": [
     "papier"
   ],
   "upcoming": [
-    {
-      "date": "2026-12-30",
-      "types": [
-        "restmuell"
-      ]
-    },
     {
       "date": "2027-01-04",
       "types": [
